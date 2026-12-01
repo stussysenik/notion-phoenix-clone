@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Elixir, Phoenix 1.8, LiveView 1.1, Ecto, SQLite3 (ecto_sqlite3), Tailwind v4, esbuild
+  App: NotionClone - a Notion-like workspace with pages, nested sidebar, and block-based editor
+  Conventions: conventional commits, mix precommit before done, no inline scripts, use <.icon> and <.input>
+  UI: polished, minimal, responsive, subtle micro-interactions; monochrome base with restrained accent
+
+rules:
+  proposal:
+    - Include Non-goals
+    - Keep scope shippable
+  tasks:
+    - Small verifiable chunks
+    - Include verification commands
