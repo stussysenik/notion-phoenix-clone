@@ -1,18 +1,34 @@
-# NotionClone
+# Notion Clone
 
-To start your Phoenix server:
+A minimal Notion-like workspace built with Phoenix LiveView.
 
-* Run `mix setup` to install and setup dependencies
-* Start Phoenix endpoint with `mix phx.server` or inside IEx with `iex -S mix phx.server`
+## Features
 
-Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
+- Nested pages in sidebar
+- Create, rename, delete pages (deleting removes descendants)
+- Block-based editor: paragraph, heading, todo, bullet
+- Add/edit/delete blocks, persisted in SQLite
 
-Ready to run in production? Please [check our deployment guides](https://hexdocs.pm/phoenix/deployment.html).
+## Setup
 
-## Learn more
+```bash
+mix setup
+```
 
-* Official website: https://www.phoenixframework.org/
-* Guides: https://hexdocs.pm/phoenix/overview.html
-* Docs: https://hexdocs.pm/phoenix
-* Forum: https://elixirforum.com/c/phoenix-forum
-* Source: https://github.com/phoenixframework/phoenix
+## Run
+
+```bash
+mix phx.server
+```
+
+Visit [localhost:4000](http://localhost:4000).
+
+## Quality
+
+```bash
+mix precommit
+```
+
+## OpenSpec
+
+Planning artifacts live in `openspec/changes/notion-clone-mvp/`.
